@@ -1,6 +1,8 @@
 # 設計書の固有規約
 
-`docs/plans/`に置く設計書の節の順序、状態遷移、凍結、およびレビューの汎用規則は[`docs-driven-dev`](https://github.com/stepney141/docs-driven-dev)に従い、本書は<プロジェクト名>に固有の規則を定める。
+`docs/plans/`に置く設計書の節の順序、状態遷移、凍結、およびレビューの汎用規則は、`docs-driven-dev`スキルの`references/plans.md`に従う。
+このスキルを導入していない環境では、公開リポジトリ[`docs-driven-dev`](https://github.com/stepney141/docs-driven-dev)の`references/plans.md`を参照する。
+本書は<プロジェクト名>に固有の規則だけを定める。
 
 ## 先行実装
 
