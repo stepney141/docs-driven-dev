@@ -29,7 +29,7 @@ description: docs/に置く文書（設計書、ADR、提案、調査メモ、�
 | 提案 | `docs/proposals/` | [references/proposals.md](references/proposals.md) | `docs/proposals/README.md` |
 | 調査メモ | `docs/research/` | [references/research.md](references/research.md) | `docs/research/README.md` |
 | 監査報告 | `docs/audits/` | [references/audits.md](references/audits.md) | `docs/audits/README.md` |
-| 測定記録 | `docs/measurements/<設計書名>/` | [references/measurements.md](references/measurements.md) | `docs/measurements/README.md` |
+| 測定記録 | `docs/measurements/<設計書名>/` | [references/measurements.md](references/measurements.md) | `docs/plans/README.md` |
 | 教訓 | `docs/lessons/` | [references/lessons.md](references/lessons.md) | `docs/lessons/README.md` |
 | 手引き | `docs/guides/` | [references/guides.md](references/guides.md) | `docs/guides/README.md` |
 | ブランチ、worktree、コミット | リポジトリ全体 | [references/git-workflow.md](references/git-workflow.md) | `CONTRIBUTING.md` |

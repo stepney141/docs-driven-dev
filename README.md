@@ -27,7 +27,7 @@
 | [references/adr.md](references/adr.md) | ADRの対象、ファイル名、5つの見出しからなるテンプレート、ステータス、および不変性 |
 | [references/proposals.md](references/proposals.md) | 提案の役割、「候補の扱い」の4つの状態、および決着時の凍結 |
 | [references/research.md](references/research.md) | 先行研究の調査メモにおける一次資料の引用と更新規則 |
-| [references/audits.md](references/audits.md) | 監査報告と原因調査報告の命名、構成、および凍結 |
+| [references/audits.md](references/audits.md) | 監査報告と原因調査報告の命名、構成、凍結、および索引 |
 | [references/measurements.md](references/measurements.md) | 測定記録の配置、命名、および6つの見出しの順序 |
 | [references/lessons.md](references/lessons.md) | 教訓として切り出す基準、4つの見出し、索引、および自動検査への昇格 |
 | [references/guides.md](references/guides.md) | 手引きの責務とdocコメントとの分担 |

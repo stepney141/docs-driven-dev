@@ -13,6 +13,6 @@
 | `measurements/` | 性能、速度、品質などの測定と診断の記録。設計書ごとの`<設計書名>/`または単発用の`adhoc/`に置く（書式は同スキルの`references/measurements.md`）。 |
 | [lessons/](lessons/README.md) | 作業で詰まった箇所から得た汎用的な教訓。1つの教訓につき1ファイルで置く。 |
 | [guides/](guides/README.md) | 人間とエージェントが手順どおりに実行する手引き。 |
-| `audits/` | ある時点のコード、テスト、データ、または文書を対象にした監査報告と原因調査報告。作成後は凍結する（書式は同スキルの`references/audits.md`）。 |
+| [audits/](audits/README.md) | ある時点のコード、テスト、データ、または文書を対象にした監査報告と原因調査報告。作成後は凍結する。 |
 | [research/](research/README.md) | 他の実装、論文、および公開の記録を調べた先行研究の調査メモ。 |
 | [proposals/](proposals/README.md) | 調査メモや監査報告を根拠に、試す候補と順序を示す提案。決着したら`proposals/archived/`へ移す。 |

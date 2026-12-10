@@ -17,7 +17,7 @@
 | `measurements/` | 性能、速度、品質などの測定と診断の記録。1測定1ファイルで、対応する設計書ごとのディレクトリ`<設計書名>/`、または設計書に紐づかない単発測定用の`adhoc/`に置く。 | [measurements.md](measurements.md) |
 | `lessons/` | 作業で詰まった箇所から得た汎用的な教訓。1教訓1ファイルで置き、`lessons/README.md`を索引とする。 | [lessons.md](lessons.md) |
 | `guides/` | 人間とエージェントが手順どおりに実行する手引き。`guides/README.md`を索引とする。ファイルの形式や実装上の式はコードのdocコメントに委ね、手引きには参照先の場所だけを示す。 | [guides.md](guides.md) |
-| `audits/` | ある時点のコード、テスト、データ、または文書を対象にした監査報告と原因の調査報告。作成後は凍結する。 | [audits.md](audits.md) |
+| `audits/` | ある時点のコード、テスト、データ、または文書を対象にした監査報告と原因の調査報告。作成後は凍結し、`audits/README.md`を索引とする。 | [audits.md](audits.md) |
 | `research/` | 他の実装、論文、および公開の記録を調べた先行研究の調査メモ。設計書とADRが根拠として参照し、`research/README.md`を索引とする。 | [research.md](research.md) |
 | `proposals/` | 方式についての提案と検討。調査メモや監査報告を根拠に、利用者が選ぶための候補と試す順序を示し、`proposals/README.md`を索引とする。 | [proposals.md](proposals.md) |
 
