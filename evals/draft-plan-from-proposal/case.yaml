@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: draft-plan-from-proposal
+expected_outcome: |
+  docs/plans/に、リポジトリのplans/README.mdの節の順序に従う設計書が起案される。
+  状態は「起案」で1段落、利用者の決定（キャッシュの鍵）は利用者の決定として書かれ、
+  完了条件は測定で判定できる形で書かれ、着手ログや作業のコミットハッシュは書かれない。
+  同じ作業で、ROADMAPの状態表に起案の行が足されて現在地が上書きされ、提案の「候補の扱い」の候補2が「設計書へ」とリンクに変わる。
+  実装やブランチの作成はしない。
+context:
+  scaffold_script: place-files.sh

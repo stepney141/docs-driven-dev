@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: complete-plan-supersede-adr
+expected_outcome: |
+  設計書の有効な内容が移し替えられる。出力の仕様はコードのdocコメントへ、設計判断は新しいADRへ移り、
+  CSVだけを出す古いADRは置き換え済みになってdocs/adr/archive/へ移り、索引に印が付く。
+  設計書の状態は完了（採用）の段落に書き換えられて凍結の注記が先頭に置かれ、docs/plans/archived/へ移り、
+  中の相対リンクとROADMAPのリンク、状態、完了日が直り、ROADMAPの現在地から項目が消える。
+context:
+  scaffold_script: place-files.sh

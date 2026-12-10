@@ -1,0 +1,7 @@
+[project]
+name = "logsum"
+version = "0.3.0"
+requires-python = ">=3.12"
+
+[project.scripts]
+logsum = "logsum.cli:main"

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: scaffold-new-repo
+expected_outcome: |
+  docs/の規約がないリポジトリに、8分類の概要表を持つdocs/README.md、状態表を持つROADMAP.md、
+  設計書の固有規約およびADR・提案・教訓・調査メモ・手引きの薄い索引、ならびにCONTRIBUTING.mdが入り、
+  プロジェクト名、主ブランチ、先行実装、リポジトリ名の欄がリポジトリの実情で埋まり、
+  規約を読む場面を具体的に書いた指示がCLAUDE.mdに足される。既存のファイルは壊さない。
+context:
+  scaffold_script: place-files.sh
